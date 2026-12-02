@@ -1,0 +1,129 @@
+{
+  "identidad": {
+    "Nombre": "Agg Criollo Wasauki",
+    "Tutora": "Karla Camacho",
+    "Inicio": "23 de octubre de 2026",
+    "Transporte": "Caja pequeña de lata forrada con algodón y tela suave.",
+    "Hogar": "Cama improvisada con colchón de muñecas."
+  },
+  "entradas": [
+    {
+      "fecha": "2026-10-23",
+      "titulo": "Primer y último día",
+      "tema": "Cuidados",
+      "relato": "Hoy registramos a Agg como nuestro compañero.",
+      "dificultad": "Sosa.",
+      "reflexion": "Me di cuenta de que cuidar algo frágil requiere estar atento todo el tiempo y no actuar por impulso. Y no entregarle el huevo a Sosa.",
+      "fotos": [
+        "2026-10-23-01.png",
+        "2026-10-23-02.jpg"
+      ]
+    },
+    {
+      "fecha": "2026-10-24",
+      "titulo": "Renacimiento y ¿nuevos gustos?",
+      "tema": "Ballet",
+      "relato": "Agg renació y le construí una cuna acolchada con una caja y algodón para que no sufriera golpes en la mochila. Lo llevé a mi ensayo de ballet. Creo que le gustó.",
+      "dificultad": "Un compañero quiso jugar y hacerle una broma, así que tuve que poner límites y protegerlo.",
+      "reflexion": "Aprendí que ser responsable también implica decir «no» a situaciones que ponen en riesgo lo que te importa.",
+      "fotos": [
+        "2026-10-24-01.png",
+        "2026-10-24-02.jpg"
+      ]
+    },
+    {
+      "fecha": "2026-10-25",
+      "titulo": "Aroma a domingo",
+      "tema": "Paseos",
+      "relato": "Último día de la semana. Agg conoció el TOBOGÁN.",
+      "dificultad": null,
+      "reflexion": "Los días más tranquilos no necesariamente tienen que ser aburridos.",
+      "fotos": [
+        "2026-10-25-01.jpg",
+        "2026-10-25-02.png"
+      ]
+    },
+    {
+      "fecha": "2026-10-26",
+      "titulo": "Día pesado",
+      "tema": "Voluntariado",
+      "relato": "Agg me acompañó a clases, por la tarde fue conmigo a hacer mis horas de voluntariado en la Colmena y por la noche me acompañó a mi ensayo de ballet.",
+      "dificultad": null,
+      "reflexion": null,
+      "fotos": [
+        "2026-10-26-01.png",
+        "2026-10-26-02.png"
+      ]
+    },
+    {
+      "fecha": "2026-10-27",
+      "titulo": "Auxilio, mate me mata",
+      "tema": "Clases",
+      "relato": "Agg fue testigo de nuestra desesperación mientras mis amigos y yo nos preparábamos para el examen de matemáticas.",
+      "dificultad": null,
+      "reflexion": "Las ciencias exactas agotan demasiado.",
+      "fotos": [
+        "2026-10-27-01.png"
+      ]
+    },
+    {
+      "fecha": "2026-10-28",
+      "titulo": "Día casual",
+      "tema": "Clases",
+      "relato": "Agg fue conmigo a clase de macroeconomía.",
+      "dificultad": null,
+      "reflexion": "Desarrollo y crecimiento económico no son lo mismo.",
+      "fotos": [
+        "2026-10-28-01.png"
+      ]
+    },
+    {
+      "fecha": "2026-11-04",
+      "titulo": "El sueño de volar",
+      "tema": "Trabajo en equipo",
+      "relato": "Como grupo pusimos a prueba el «paracaidismo» de Agg con una caída inicial de unos 2,30 metros y una segunda prueba al aire libre.",
+      "dificultad": "Ninguna, ya que somos Karla & Asociados, un grupo unido y chambeador.",
+      "reflexion": "Para trabajar en equipo, todos tienen que cooperar y tienes que confiar en tu equipo.",
+      "fotos": [
+        "2026-11-04-01.png"
+      ]
+    },
+    {
+      "fecha": "2026-11-06",
+      "titulo": "Día casual",
+      "tema": "Clases",
+      "relato": "Agg fue a clase de física conmigo y mis compañeros.",
+      "dificultad": null,
+      "reflexion": "En física aprendemos que la fuerza y el impacto importan. Hoy vi lo importante que es proteger bien algo delicado.",
+      "fotos": [
+        "2026-11-06-01.jpg"
+      ]
+    },
+    {
+      "fecha": "2026-11-12",
+      "titulo": "Apostando por su futuro",
+      "tema": "Humor",
+      "relato": "En la anécdota del diario, Agg se metió en una historia de póker y ruleta.",
+      "dificultad": "El chiste del diario es que los banearon por ganar mucho dinero en la ruleta.",
+      "reflexion": "La reflexión sigue el chiste sobre perder y remata diciendo que Karla no deja al huevo ser feliz con su vida nocturna.",
+      "fotos": [
+        "2026-11-12-01.png",
+        "2026-11-12-02.png",
+        "2026-11-12-03.png"
+      ]
+    },
+    {
+      "fecha": "2026-11-30",
+      "titulo": "Mi huevo y yo somos una función continua",
+      "tema": "Clases",
+      "relato": "Si lo suelto, aparece una discontinuidad, y no es removible. Agg aprendió a calcular áreas con integrales y que la vida no es un circo. También pasó un rato con el tío Maykel. Le cae bien y dice que quiere conocer Tupiza.",
+      "dificultad": "El calor de la C-24 casi cocina a Agg y lo convierte en huevo duro.",
+      "reflexion": "Las integrales y Agg se llevan mal. Son como agua y aceite.",
+      "fotos": [
+        "2026-11-30-01.png",
+        "2026-11-30-02.png",
+        "2026-11-30-03.png"
+      ]
+    }
+  ]
+}
